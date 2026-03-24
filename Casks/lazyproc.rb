@@ -3,7 +3,7 @@ cask "lazyproc" do
   name "lazyproc"
   desc "A TUI process orchestrator with git worktree support"
   homepage "https://github.com/blucin/lazyproc"
-  version "0.2.0"
+  version "0.3.0"
 
   livecheck do
     skip "Auto-generated on release."
@@ -14,22 +14,22 @@ cask "lazyproc" do
   on_macos do
     on_intel do
       url "https://github.com/blucin/lazyproc/releases/download/v#{version}/lazyproc_Darwin_x86_64.tar.gz"
-      sha256 "d133e38ae592fc3baf235f2c26384c2e1fbfc42b70dbd1dce79407fc061b314b"
+      sha256 "3b60fa75858dad7ff6515f495af2056e4294287457d2e87427ae58fb952be420"
     end
     on_arm do
       url "https://github.com/blucin/lazyproc/releases/download/v#{version}/lazyproc_Darwin_arm64.tar.gz"
-      sha256 "1302425142342e0d22d84fb2e7745f13e8379992f42fd5fd634b9d14c1f53a56"
+      sha256 "9c85e00bce20df6ec5aec33db39669e88482924406b9c91ac8d5975d434586bb"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/blucin/lazyproc/releases/download/v#{version}/lazyproc_Linux_x86_64.tar.gz"
-      sha256 "5d2f8711b902687018df09c585634e026b127a902292f4884c72302fa10d96e8"
+      sha256 "5e19c7ab8795d57aca057713e5b5b0485e11194f165b5b878babe2d7089813d8"
     end
     on_arm do
       url "https://github.com/blucin/lazyproc/releases/download/v#{version}/lazyproc_Linux_arm64.tar.gz"
-      sha256 "5f03d87a5709e4cfd408553ea50517edd0b5002d13d8a05059061c31f00045a2"
+      sha256 "f73e794cce499028f21622b19d7bf2f43066fb1075648b0e86d003f30e0f74ca"
     end
   end
 
